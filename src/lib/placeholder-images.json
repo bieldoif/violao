@@ -9,9 +9,9 @@
     },
     {
       "id": "solution",
-      "description": "A visual representation of musical harmony and structure.",
-      "imageUrl": "https://picsum.photos/seed/harmony/600/400",
-      "imageHint": "music notes"
+      "description": "A person playing a guitar.",
+      "imageUrl": "https://picsum.photos/seed/guitar/600/400",
+      "imageHint": "person guitar"
     },
     {
       "id": "testimonial1",
