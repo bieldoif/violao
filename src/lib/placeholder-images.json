@@ -9,9 +9,9 @@
     },
     {
       "id": "solution",
-      "description": "A person playing a piano.",
-      "imageUrl": "https://picsum.photos/seed/piano/600/400",
-      "imageHint": "piano music"
+      "description": "A person playing a guitar.",
+      "imageUrl": "https://picsum.photos/seed/guitar-playing/600/400",
+      "imageHint": "guitar music"
     },
     {
       "id": "testimonial1",
