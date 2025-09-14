@@ -9,9 +9,9 @@
     },
     {
       "id": "solution",
-      "description": "A person playing a guitar.",
-      "imageUrl": "https://picsum.photos/seed/guitar-playing/600/400",
-      "imageHint": "guitar music"
+      "description": "A person's hands playing an acoustic guitar.",
+      "imageUrl": "https://picsum.photos/seed/guitar-player/600/400",
+      "imageHint": "guitar play"
     },
     {
       "id": "testimonial1",
