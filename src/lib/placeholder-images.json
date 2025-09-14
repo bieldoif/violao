@@ -3,9 +3,9 @@
   "placeholderImages": [
     {
       "id": "hero",
-      "description": "A musician playing an acoustic guitar.",
-      "imageUrl": "https://picsum.photos/seed/guitar/1200/800",
-      "imageHint": "musician guitar"
+      "description": "A boat on the water.",
+      "imageUrl": "https://picsum.photos/seed/boat/1200/800",
+      "imageHint": "boat water"
     },
     {
       "id": "solution",
