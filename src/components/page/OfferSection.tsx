@@ -46,8 +46,8 @@ export function OfferSection({ offer, bonuses }: OfferSectionProps) {
               </CardHeader>
               <CardContent className="flex flex-col items-center space-y-4">
                 <div className="text-center">
-                  <p className="line-through text-muted-foreground">De R$197</p>
-                  <p className="text-5xl font-bold font-headline text-primary">3x R$6,66</p>
+                  <p className="line-through text-muted-foreground">De R$997</p>
+                  <p className="text-5xl font-bold font-headline text-primary">4x R$4,99</p>
                   <p className="text-muted-foreground">ou R$19,99 à vista</p>
                 </div>
                 <ul className="w-full space-y-2 text-sm text-muted-foreground">
