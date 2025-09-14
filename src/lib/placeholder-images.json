@@ -1,3 +1,35 @@
+
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A musician passionately playing a piano in a softly lit room.",
+      "imageUrl": "https://picsum.photos/seed/musician/1200/800",
+      "imageHint": "musician piano"
+    },
+    {
+      "id": "solution",
+      "description": "A visual representation of musical harmony and structure.",
+      "imageUrl": "https://picsum.photos/seed/harmony/600/400",
+      "imageHint": "music notes"
+    },
+    {
+      "id": "testimonial1",
+      "description": "Portrait of a happy student.",
+      "imageUrl": "https://picsum.photos/seed/student1/100/100",
+      "imageHint": "happy person"
+    },
+    {
+      "id": "testimonial2",
+      "description": "Portrait of a smiling student.",
+      "imageUrl": "https://picsum.photos/seed/student2/100/100",
+      "imageHint": "smiling person"
+    },
+    {
+      "id": "testimonial3",
+      "description": "Portrait of a joyful student.",
+      "imageUrl": "https://picsum.photos/seed/student3/100/100",
+      "imageHint": "joyful person"
+    }
+  ]
 }
