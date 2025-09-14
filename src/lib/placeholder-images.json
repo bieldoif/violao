@@ -9,9 +9,9 @@
     },
     {
       "id": "solution",
-      "description": "An ocean view.",
-      "imageUrl": "https://picsum.photos/seed/ocean/600/400",
-      "imageHint": "ocean water"
+      "description": "A person playing a piano.",
+      "imageUrl": "https://picsum.photos/seed/piano/600/400",
+      "imageHint": "piano music"
     },
     {
       "id": "testimonial1",
