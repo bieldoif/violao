@@ -3,9 +3,9 @@
   "placeholderImages": [
     {
       "id": "hero",
-      "description": "A musician passionately playing a piano in a softly lit room.",
-      "imageUrl": "https://picsum.photos/seed/musician/1200/800",
-      "imageHint": "musician piano"
+      "description": "A musician playing an acoustic guitar.",
+      "imageUrl": "https://picsum.photos/seed/guitar/1200/800",
+      "imageHint": "musician guitar"
     },
     {
       "id": "solution",
