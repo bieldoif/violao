@@ -1,5 +1,3 @@
-import { generateSalesCopy } from '@/ai/flows/generate-sales-copy';
-import { suggestOffersAndBonus } from '@/ai/flows/suggest-offers-and-bonus';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 import { Header } from '@/components/page/Header';
@@ -15,30 +13,25 @@ import { FinalCtaSection } from '@/components/page/FinalCtaSection';
 import { Footer } from '@/components/page/Footer';
 
 export default async function Home() {
-  const productDescription = `
-    The course is 'Método Tocar de Ouvido'. It's designed to teach students how to play popular songs on guitar or piano just by ear, even for absolute beginners. 
-    The core of the method is a step-by-step guide to Harmony and Auditory Perception, freeing students from reliance on tabs and sheet music. 
-    It addresses common frustrations like being tired of depending on written music, hearing a beloved song but being unable to play it by ear, and feeling demotivated by the belief that one 'doesn't have a good ear' or 'lacks talent'. 
-    The course offers a structured method with both theory and practice, video lessons, and support materials (PDFs). 
-    Key transformations and benefits for students include: developing auditory perception to identify notes, chords, and melodies; being able to play songs by ear without sheet music; applying harmony to improvise and memorize songs; and achieving musical autonomy. 
-    Differentiators include direct support from the instructor and a community. The offer comes with a 7-day satisfaction guarantee.
-    The main headline should be something strong and clear that shows the transformation, like: 'Play 200 popular songs on guitar/piano JUST BY EAR — even if you've never studied music before'.
-    The subtitle should reinforce the promise with an additional benefit, like: 'Learn Harmony and Auditory Perception step by step, freeing yourself from tabs and playing your favorite songs without relying on them.'
-  `;
+  const salesCopy = {
+    headline: 'Toque 200 músicas populares no violão/piano SÓ DE OUVIDO — mesmo que você nunca tenha estudado música antes',
+    subHeadline: 'Aprenda Harmonia e Percepção Auditiva passo a passo, libertando-se das tablaturas e tocando suas músicas favoritas sem depender delas.',
+    problem: 'Cansado de depender de cifras e tablaturas?\nOuve uma música que ama, mas não consegue tocar de ouvido?\nAcha que não tem "dom" ou "ouvido bom" para a música?',
+    solution: 'O curso \'Método Tocar de Ouvido\' foi desenhado para ensinar estudantes a tocar músicas populares no violão ou piano apenas de ouvido, mesmo para iniciantes. O núcleo do método é um guia passo a passo de Harmonia e Percepção Auditiva, libertando os alunos da dependência de cifras e partituras.',
+    benefits: 'Desenvolva a percepção auditiva para identificar notas, acordes e melodias.\nToque suas músicas favoritas de ouvido, sem precisar de cifras.\nEntenda a estrutura das músicas para improvisar e criar arranjos.\nGanhe autonomia e confiança para tocar em qualquer situação.',
+    socialProof: '"Este curso mudou minha vida! Finalmente consigo tocar as músicas que amo."\n"Didática incrível! O professor explica tudo de forma clara e simples."\n"Nunca pensei que seria capaz de tocar de ouvido, mas este método tornou isso possível."',
+    offer: 'Acesso vitalício ao curso completo.\nMaterial de apoio em PDF.\nSuporte direto com o professor para tirar dúvidas.',
+    guarantee: 'Você tem 7 dias para experimentar o curso. Se não ficar satisfeito, devolvemos 100% do seu dinheiro, sem perguntas.',
+    faq: 'Preciso ter algum conhecimento prévio?\nR: Não, o curso é para todos, do iniciante ao avançado.\nServe para violão e teclado/piano?\nR: Sim, os conceitos se aplicam a ambos.\nEm quanto tempo vejo resultados?\nR: Com dedicação, você notará grande progresso nas primeiras semanas.'
+  };
 
-  const salesCopyPromise = generateSalesCopy({
-    productDescription,
-    tone: 'motivational, personal, simple, emotional, transformational',
-    keywords: 'play by ear, music theory, auditory perception, harmony, guitar, piano, musical independence',
-  });
-
-  const offersPromise = suggestOffersAndBonus({
-    courseName: 'Método Tocar de Ouvido',
-    courseDescription: 'A course that teaches students to play popular songs on guitar or piano by ear using a step-by-step method focused on Harmony and Auditory Perception.',
-    targetAudience: 'Aspiring musicians, both beginners and those with some experience, who want to free themselves from sheet music and play songs intuitively.',
-  });
-
-  const [salesCopy, offers] = await Promise.all([salesCopyPromise, offersPromise]);
+  const offers = {
+    bonusSuggestions: [
+      'Apostila com 50 Músicas Cifradas para Iniciantes',
+      'Acesso a um grupo exclusivo de alunos no WhatsApp',
+      'Aula ao vivo mensal para tirar dúvidas'
+    ]
+  };
 
   const heroImage = PlaceHolderImages.find(img => img.id === 'hero');
   const solutionImage = PlaceHolderImages.find(img => img.id === 'solution');
