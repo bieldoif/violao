@@ -9,9 +9,9 @@
     },
     {
       "id": "solution",
-      "description": "A person playing an acoustic guitar.",
-      "imageUrl": "https://picsum.photos/seed/guitar-player/600/400",
-      "imageHint": "person guitar"
+      "description": "An ocean view.",
+      "imageUrl": "https://picsum.photos/seed/ocean/600/400",
+      "imageHint": "ocean water"
     },
     {
       "id": "testimonial1",
